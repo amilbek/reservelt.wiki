@@ -12,10 +12,10 @@ It solves problem such as searching several restaurants and calling them one-by 
 **Team members**
 | Full Name             | email                                    | Areas of responsibility |
 | --------------------- | ---------------------------------------- | ----------------------- |
-| Bhavana Shivaraju     | bhavana.shivaraju001@stud.fh-dortmund.de | Restaurant module (CRUD, restaurant details) |
-| Mohammad Ali          | mohammad.moradi005@stud.fh-dortmund.de   | Restaurant searching implementation, rating service |
-| Aftab Makbul Makandar | aftab.makandar001@stud.fh-dortmund.de    | Table reservation (other manipulations) |
-| Amilbek Nurbolat      | nurbolat.amilbek001@stud.fh-dortmund.de  | User module (CRUD, authorization) |
+| Bhavana Shivaraju     | **** | Restaurant module (CRUD, restaurant details) |
+| Mohammad Ali          | ****   | Restaurant searching implementation, rating service |
+| Aftab Makbul Makandar | ****    | Table reservation (other manipulations) |
+| Amilbek Nurbolat      | ****  | User module (CRUD, authorization) |
 
 **Functionalities**
 - User registration/authorization
