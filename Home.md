@@ -1,1 +1,1 @@
-Welcome to the reservelt wiki!
+Welcome to the Reservelt Wiki!
