@@ -15,7 +15,7 @@ It solves problem such as searching several restaurants and calling them one-by 
 | Bhavana Shivaraju     | **** | Restaurant module (CRUD, restaurant details) |
 | Mohammad Ali          | ****   | Restaurant searching implementation, rating service |
 | Aftab Makbul Makandar | ****    | Table reservation (other manipulations) |
-| Amilbek Nurbolat      | ****  | User module (CRUD, authorization) |
+| Amilbek Nurbolat      | ****  | User module (CRUD, authorization), Table reservation (other manipulations) |
 
 **Functionalities**
 - User registration/authorization
