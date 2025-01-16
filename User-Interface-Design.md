@@ -1,1 +1,0 @@
-Figma Link - https://www.figma.com/design/pdLEdPqS1M6RflsMDA5aRz/Reservelt?node-id=1-6&t=ok28X5PirQVqOwpL-1
