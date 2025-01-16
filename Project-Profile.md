@@ -9,14 +9,6 @@ It solves problem such as searching several restaurants and calling them one-by 
 1. Customers of restaurants
 1. Restaurants
 
-**Team members**
-| Full Name             | email                                    | Areas of responsibility |
-| --------------------- | ---------------------------------------- | ----------------------- |
-| Bhavana Shivaraju     | **** | Restaurant module (CRUD, restaurant details) |
-| Mohammad Ali          | ****   | Restaurant searching implementation, rating service |
-| Aftab Makbul Makandar (does not have the course)| ****    | Table reservation (other manipulations) |
-| Amilbek Nurbolat      | ****  | User module (CRUD, authorization), Table reservation (other manipulations) |
-
 **Functionalities**
 - User registration/authorization
 - User profile operations (CRUD)
